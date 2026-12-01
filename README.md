@@ -1,3 +1,3 @@
 # ism2411-lab15
 Name : Zeb Virani
-python aggreggate.py
+python aggregate.py
